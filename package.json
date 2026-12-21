@@ -1,0 +1,32 @@
+{
+  "name": "magic-of-undead",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "assets": "node tools/build-assets.mjs",
+    "icons": "node tools/build-icons.mjs",
+    "assets:env": "node tools/build-env.mjs",
+    "assets:fetch-env": "node tools/fetch-kaykit-env.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "~0.187.0",
+    "three-custom-shader-material": "^6.4.0",
+    "three.quarks": "^0.18.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "meshoptimizer": "^1.3.0",
+    "vite": "^8.4.4"
+  }
+}
