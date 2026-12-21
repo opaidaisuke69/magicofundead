@@ -28,11 +28,14 @@
       "runtimeArgs": [
         "vite",
         "preview",
+        "--base",
+        "/magicofundead/",
         "--port",
         "5175",
         "--strictPort"
       ],
-      "port": 5175
+      "port": 5175,
+      "url": "http://localhost:5175"
     }
   ]
 }
