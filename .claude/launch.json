@@ -28,8 +28,6 @@
       "runtimeArgs": [
         "vite",
         "preview",
-        "--base",
-        "/magicofundead/",
         "--port",
         "5175",
         "--strictPort"
